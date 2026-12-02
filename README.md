@@ -282,6 +282,6 @@ Mögliche nächste Schritte, die noch nicht als implementiert gelten:
 
 ## Autor
 
-**Victor Martin** – Wirtschaftsinformatiker (BSc), ZHAW
+**Victor Martin** – Wirtschaftsinformatiker (BSc)
 
 [Portfolio](https://victormartin.carrd.co/) · [GitHub](https://github.com/vichi18)
